@@ -1,5 +1,5 @@
 {% set name = "quill" %}
-{% set version = "13.1.0" %}
+{% set version = "14.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/odygrd/quill/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: a08b93bafc7e712b28eb47e4a1ed9b60fc01ac7fad3ce269f1f100560a506a85
+  sha256: cc6b79c4e65328dbc36e7820a6f641e3121a447d6383863d2b4a2f6487837f04
   patches:
     - patches/fix.patch
 
