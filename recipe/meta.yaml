@@ -8,11 +8,9 @@ package:
 source:
   url: https://github.com/odygrd/quill/archive/refs/tags/v{{ version }}.tar.gz
   sha256: a3a429515db4735aa1b01e61ca7be8c22050e79e338f7470522c1806ef62eff6
-  patches:
-    - patches/fix.patch
 
 build:
-  number: 0
+  number: 1
 
 requirements:
   build:
